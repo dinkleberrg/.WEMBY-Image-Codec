@@ -1,1 +1,1 @@
-"# .WEMBY-Image-Codec" 
+# .WEMBY-Image-Codec
